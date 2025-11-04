@@ -60,6 +60,6 @@ public abstract class Product {
     @Override
     public String toString(){
         System.out.printf(" Shown item: %s  \n Item type: %s  \n Item price: %.2f",title,type,price);
-        return "Title: " + title + ", Description: " + description + ", Price: " + price;
+        return "";
     }
 }
