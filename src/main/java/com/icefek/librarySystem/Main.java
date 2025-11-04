@@ -6,8 +6,7 @@ import com.icefek.librarySystem.model.ProductType;
 public class Main {
     public static void main(String[] args){
         System.out.println("Hello World");
-        AdditionalProduct product = new AdditionalProduct();
-        product.setType(ProductType.PEN);
-        System.out.println(product.getProductType());
+        AdditionalProduct product = new AdditionalProduct("Excalibur",ProductType.PEN,0.75);
+
     }
 }

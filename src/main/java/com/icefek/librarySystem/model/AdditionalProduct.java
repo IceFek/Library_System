@@ -1,9 +1,7 @@
 package com.icefek.librarySystem.model;
 
 public class AdditionalProduct extends Product {
-    private String type;
-
-    public void setType(String type){
-        this.type = type;
+    public AdditionalProduct(String title,ProductType type,double price) {
+        super(title,type,price);
     }
 }

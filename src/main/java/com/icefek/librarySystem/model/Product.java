@@ -5,17 +5,14 @@ public abstract class Product {
     private ProductType type;
     private double price;
 
-    public Product(){
-        title = "Untitled";
+    {
         shortDescription = "No info";
-        description = "No  description";
-        price = 0.1;
+        description = "No description";
     }
 
-    public Product(String title, String shortDescription, String description, double price){
+    public Product(String title,ProductType type,double price){
         this.title = title;
-        this.shortDescription = shortDescription;
-        this.description = description;
+        this.type = type;
         this.price = price;
     }
 
@@ -59,5 +56,10 @@ public abstract class Product {
     }
     public ProductType getType() {
         return type;
+    }
+    @Override
+    public String toString(){
+        System.out.printf(" Shown item: %s  \n Item type: %s  \n Item price: %.2f",title,type,price);
+        return "Title: " + title + ", Description: " + description + ", Price: " + price;
     }
 }
