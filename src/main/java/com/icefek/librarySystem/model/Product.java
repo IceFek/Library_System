@@ -2,6 +2,7 @@ package com.icefek.librarySystem.model;
 
 public abstract class Product {
     private String title,shortDescription,description;
+    private ProductType type;
     private double price;
 
     public Product(){
@@ -51,5 +52,12 @@ public abstract class Product {
             throw new IllegalArgumentException("Price must be greater than 0");
         }
         this.price = price;
+    }
+
+    public final void setType(ProductType type){
+        this.type = type;
+    }
+    public ProductType getType() {
+        return type;
     }
 }
