@@ -16,8 +16,13 @@ public abstract class TemproraryDataBase {
         userDataBase.put(user2.getId(),user2);
     }
 
-    public static Product findByTitle(String title) {
-
-        return productDataBase.get(title);
+    public static Optional<Product> findByTitle(String title) {
+        Product returnProduct = null;
+        for(Product product : productDataBase.values()){
+            if(product.getTitle().equals(title)){
+                returnProduct  = product;
+            }
+        }
+        return Optional.ofNullable(returnProduct);
     }
 }
