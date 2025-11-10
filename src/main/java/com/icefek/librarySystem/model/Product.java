@@ -1,13 +1,19 @@
 package com.icefek.librarySystem.model;
 
+import com.icefek.librarySystem.util.IdHanlder;
+
+import java.util.UUID;
+
 public abstract class Product {
     private String title,shortDescription,description;
     private ProductType type;
+    private final String id;
     private double price;
 
     {
         shortDescription = "No info";
         description = "No description";
+        id = IdHanlder.generateId();
     }
 
     public Product(String title,ProductType type,double price){
@@ -59,7 +65,10 @@ public abstract class Product {
     }
     @Override
     public String toString(){
-        System.out.printf(" Shown item: %s  \n Item type: %s  \n Item price: %.2f",title,type,price);
+        System.out.printf("|Shown item: %s\n  |Item type: %s\n  |Item price: %.2f,\n============================ ",title,type,price);
         return "";
+    }
+    public String getId(){
+        return id;
     }
 }
