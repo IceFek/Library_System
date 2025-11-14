@@ -1,5 +1,6 @@
 package com.icefek.librarySystem.model;
 
+import com.icefek.librarySystem.util.FormatConstant;
 import com.icefek.librarySystem.util.IdHanlder;
 
 import java.util.UUID;
@@ -65,7 +66,7 @@ public abstract class Product {
     }
     @Override
     public String toString(){
-        System.out.printf("|Shown item: %s\n  |Item type: %s\n  |Item price: %.2f,\n============================ ",title,type,price);
+        System.out.printf("|Shown item: %s;\n  |Item type: %s;\n  |Item price: %.2f;\n%s",title,type,price, FormatConstant.ENDING.get());
         return "";
     }
     public String getId(){

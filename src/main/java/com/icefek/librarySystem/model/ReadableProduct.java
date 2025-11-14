@@ -1,5 +1,5 @@
 package com.icefek.librarySystem.model;
-
+import com.icefek.librarySystem.util.*;
 public class ReadableProduct extends Product {
     private String author;
     public ReadableProduct(String title,String author,ProductType type,double price) {
@@ -15,8 +15,7 @@ public class ReadableProduct extends Product {
 
     @Override
     public String toString(){
-        System.out.printf(" Shown item: %s  \n Item type: %s  \n Item price: %.2f  \n Item author: %s",getTitle(),getType(),getPrice(),getAuthor());
+        System.out.printf("|Shown item: %s;\n  |Item type: %s;\n  |Item price: %.2f;\n  |Item author: %s;\n%s",getTitle(),getType(),getPrice(),getAuthor(), FormatConstant.ENDING.get());
         return "";
     }
-
 }

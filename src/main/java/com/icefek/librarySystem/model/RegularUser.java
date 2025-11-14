@@ -1,7 +1,10 @@
 package com.icefek.librarySystem.model;
+import com.icefek.librarySystem.util.FormatConstant;
+
 import java.util.*;
 public class RegularUser extends User {
     private double balance;
+    private int index = 0;
     private final Map<String, Product> inventory = new HashMap<>();
     {
         balance = 1223.00;
@@ -20,10 +23,9 @@ public class RegularUser extends User {
         }
     }
     public void showInventory(){
-        System.out.print("============================\n=      USER INVENTORY      =\n============================");
+        System.out.printf("%s\n=      USER INVENTORY      =\n%s", FormatConstant.ENDING.get(),FormatConstant.ENDING.get());
         for (Product product : inventory.values()){
-            int index = 0;
-            index++;
+            ++index;
             if (product instanceof ReadableProduct){
                 product = (ReadableProduct) product;
             }
